@@ -58,7 +58,7 @@ HistGBM features are built from shifted past values only; the rolling window nev
 - **Selection metric:** mean MASE across backtest origins. Supporting metrics: MAE, RMSE, WAPE, sMAPE.
 - **No random splits.** No future observations are used in training features.
 
-A total of 490 backtest rows were produced (7 systems x 2 horizons x 10 origins x 7 models), all successful.
+A total of 490 backtest rows were produced (7 systems × 7 models × (6 weekly origins for h=7 + 4 monthly origins for h=30)), all successful.
 
 ## Model performance
 

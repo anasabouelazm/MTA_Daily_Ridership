@@ -52,9 +52,23 @@ WEEK THREE/
 │   └── model_metadata.json
 ├── forecasts/
 │   └── <system>_30day_forecast.csv        (7 files)
+├── experiments/
+│   ├── README.md
+│   ├── python/                            # experiment notebook + utilities
+│   ├── reports/                           # comparison CSVs + experiment report
+│   └── visualizations/                    # experiment PNGs
 └── visualizations/
     └── diagnostic / comparison / forecast PNG files
 ```
+
+## Week 3.1 experiments
+
+A separate experiment layer under `WEEK THREE/experiments/` tests additional
+StatsForecast models, an extended HistGBM feature set, alternative
+prediction-interval calibrations and origin-level robustness. It never changes
+the official Week 3 models, forecasts or reported results. See
+[`experiments/README.md`](experiments/README.md) and the
+[experiment results report](experiments/reports/Experiment_Results_Report.md).
 
 ## Analytical workflow
 
