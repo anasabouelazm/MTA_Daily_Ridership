@@ -62,13 +62,19 @@ flagged AS (
         BOOL_AND(roll7_recovery >= 100) OVER (
             PARTITION BY transport_name ORDER BY date_key
             ROWS BETWEEN 0 PRECEDING AND 13 FOLLOWING
-        ) AS above_next_14
+        ) AS above_next_14,
+        -- Require a complete 14-row tail. Without this guard the final 13 rows
+        -- would be judged on a short (and therefore misleading) window.
+        COUNT(*) OVER (
+            PARTITION BY transport_name ORDER BY date_key
+            ROWS BETWEEN 0 PRECEDING AND 13 FOLLOWING
+        ) = 14 AS has_full_14_day_window
     FROM recovery_daily
     WHERE row_num >= 7
 )
 SELECT
     transport_name,
-    MIN(date_key) FILTER (WHERE above AND above_next_14) AS first_sustained_100_date,
+    MIN(date_key) FILTER (WHERE above AND above_next_14 AND has_full_14_day_window) AS first_sustained_100_date,
     MIN(date_key) FILTER (WHERE above) AS first_roll7_100_date
 FROM flagged
 GROUP BY transport_name
