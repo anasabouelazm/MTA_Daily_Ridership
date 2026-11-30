@@ -203,3 +203,7 @@ These rules are applied consistently across the three weeks:
   visualizations.
 - Week 3.1 experiment report, seven comparison CSVs and five visualizations.
 - This README plus per-week READMEs describing scope, execution and caveats.
+
+## Power BI Dashboard
+
+- Added the MTA Daily Ridership Power BI dashboard (`MTA Dashboard.pbix`) to provide an interactive view of the project's key metrics and analysis.
