@@ -1,3 +1,11 @@
+## Project Files
+
+Access the complete project files, datasets, notebooks, reports, and supporting materials through the Google Drive folder:
+
+[**Open MTA Daily Ridership Project Files (Google Drive)**](https://drive.google.com/drive/folders/1dY0wvYLWFIlB9KH5k2PD1eCQFO9Ne39a?usp=drive_link)
+
+---
+
 # MTA Daily Ridership — Three-Week Analytics Project
 
 End-to-end analysis of the MTA Daily Ridership dataset: data engineering,
