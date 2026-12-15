@@ -215,3 +215,18 @@ These rules are applied consistently across the three weeks:
 ## Power BI Dashboard
 
 - Added the MTA Daily Ridership Power BI dashboard (`MTA Dashboard.pbix`) to provide an interactive view of the project's key metrics and analysis.
+
+## Documentation & Presentation
+
+- **Project Documentation:** [`docs/MTA_Project_Documentation.pdf`](docs/MTA_Project_Documentation.pdf) (Project Planning, Stakeholder Analysis, Database Design, and UI/UX Design)
+- **Capstone Presentation:** [`presentation/MTA_Daily_Ridership_DEPI_Presentation.pdf`](presentation/MTA_Daily_Ridership_DEPI_Presentation.pdf) · [`presentation/README.md`](presentation/README.md)
+
+## Team
+
+| Member | Focus Area |
+| --- | --- |
+| Anas Ahmed Mohamed | Repository Management & Project Coordination |
+| Ahmed Osama Ahmed | Data Engineering, EDA, Time Series Forecasting & Experiments |
+| Ahmed Mohamed Mostafa | Power BI Dashboard Design & Development |
+| Amr Khaled Mohamed | Data Analysis & Project Support |
+| Mazen Mohamed Ahmed | Project Documentation, Presentation Design & Capstone Delivery |
