@@ -229,4 +229,4 @@ These rules are applied consistently across the three weeks:
 | Ahmed Osama Ahmed | Data Engineering, EDA, Time Series Forecasting & Experiments |
 | Ahmed Mohamed Mostafa | Power BI Dashboard Design & Development |
 | Amr Khaled Mohamed | Data Analysis & Project Support |
-| Mazen Mohamed Ahmed | Project Documentation, Presentation Design & Capstone Delivery |
+| Mazen Mohamed Ahmed | Forecasting Evaluation & BI QA, Business Insights, Documentation & Presentation |
